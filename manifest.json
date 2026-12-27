@@ -1,0 +1,12 @@
+
+{
+  "id": "com.losslesshires.addon",
+  "name": "Lossless Hi-Res",
+  "version": "1.0.0",
+  "resources": [
+    "search",
+    "stream"
+  ],
+  "bitchordAuth": true,
+  "allowDownloads": 0
+}
