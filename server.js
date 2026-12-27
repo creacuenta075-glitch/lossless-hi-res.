@@ -6,7 +6,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const bitchord = createBitChordAuth({
-  hosts: []
+  hosts: [process.env.RENDER_EXTERNAL_HOSTNAME]
 });
 
 app.get("/manifest.json", (req, res) => {
