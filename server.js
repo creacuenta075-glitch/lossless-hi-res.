@@ -5,8 +5,14 @@ import { createBitChordAuth } from "./bitchord-addon-auth.mjs";
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+const HOST = process.env.RENDER_EXTERNAL_HOSTNAME;
+
+if (!HOST) {
+  throw new Error("Falta RENDER_EXTERNAL_HOSTNAME en Render");
+}
+
 const bitchord = createBitChordAuth({
-  hosts: [process.env.RENDER_EXTERNAL_HOSTNAME]
+  hosts: [HOST]
 });
 
 app.get("/manifest.json", (req, res) => {
